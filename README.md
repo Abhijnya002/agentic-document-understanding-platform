@@ -9,7 +9,6 @@ The platform is designed to automate:
 - **Multi-modal / LLM-based models** for zero-shot and few-shot document understanding
 - **LLM-as-a-Judge evaluation pipelines** to monitor hallucination, bias, and output quality
 
-This repository backs up the project described on the resume: *“Agentic Document Understanding Platform | Python, LLMs, LangChain, LangGraph, Hugging Face, Cloud”*.
 
 ---
 

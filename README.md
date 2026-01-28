@@ -32,7 +32,4 @@ pip install -r requirements.txt
 python examples/run_end_to_end.py --input-path path/to/document_or_image
 ```
 
-### Status
-
-This is an initial implementation scaffold. Core workflows, models, and evaluation pipelines will be fleshed out in subsequent commits to fully match the resume description.
 

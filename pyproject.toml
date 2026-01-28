@@ -1,0 +1,19 @@
+[project]
+name = "agentic-document-understanding-platform"
+version = "0.1.0"
+description = "Agentic multi-step document understanding platform using LangChain, LangGraph, and Hugging Face."
+authors = [
+  { name = "Your Name" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff", "black", "pytest"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
